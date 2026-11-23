@@ -1,7 +1,7 @@
 # Changelog
 
-## v0.6.44 (2026-11-21)
+## v1.0.1 (2026-11-23)
 
-Release version 0.6.44 (release channel)
+Release version 1.0.1 (release channel)
 
 Built from source repo: https://github.com/kcsapersona/aPersona-Identity_Multi-Tenant_Source
