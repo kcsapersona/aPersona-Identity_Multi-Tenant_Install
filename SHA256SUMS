@@ -220,9 +220,9 @@ aaba4dee223d778928b9b9d971bfa2d4ef804222b1601c84b26b7d6e5f671759  ./amfa-service
 4d61130fbb6759cd523a6052f55facfed614016528be98f2c36e9ed9081bd149  ./amfa-service-multi-tenants/cdk/lambda/admininitauth/dist/logRequest.js.map
 db674f4c662cf5733c4898344eb9c67a0364ed6c01611e10ff2f30edf1725f5d  ./amfa-service-multi-tenants/cdk/lambda/admininitauth/dist/admininitauth.js
 0118a0dc2cdaa2eb7b8c5f09b24f7990fb4957890cbe612561ee5b5b56b8281c  ./amfa-service-multi-tenants/cdk/lambda/amfa/package.json
-8843e3108c1929c0eee1ab5df0fb8198fa0d09b3dccdff295e9dc6e4886dfaca  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js.map
+c5e8bcb94ce0847823573bf1bfbdd0cd8a5992747d8ad46c9061c315c640cf8d  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js.map
 9e4aebe4653c5ab1b6666f7e32aec7d70d953859317c5207f5b9ca0afc241425  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/const.js
-7f0af2a113490767f0b744f92c96feea84f0ffdb612232d2d8c2e3776f2dcb13  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js
+d0d06b0a0a1410f14a6f11b119303f845d4b5691717cb1ec36f98e408054f7d2  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js
 c716d12766ea1f4f276b127e6b07b5674b054b168cddb81f20eefd27131ef4c3  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/const.js.map
 f1bf3f624211cc1b702d0518031c52707229a353f01e10dd01b1122a252e66a8  ./amfa-service-multi-tenants/cdk/lambda/checkuser/package.json
 4b6aa7760e84470ae6b21569864d266800f34d8ac142e2c649eea8ff07aaa52e  ./amfa-service-multi-tenants/cdk/lambda/checkuser/dist/logRequest.js
@@ -1328,7 +1328,7 @@ e784da60c7183d26617d7a1fadbb2fe7a1eea6256872e7772d68b501fb37daef  ./amfa-admin-p
 15a0872045e3d24e20a4cf518da11937a13309c5ca70a2298d9e45b431ed90a5  ./amfa-admin-portal-multi-tenants/cdk/lib/userpool.js
 d5ab74cd2f10d786d1a9121efcf8cbce457d1c6167ffb6d1ebaaed0a2a6d3f73  ./aPersona_ASM-and-aPersona_Identity_Mgr_Ts_Cs.txt
 fc36a5a88f2d640ef502c893fc49645015788290b4b465c1ecfdb945b419f1bb  ./NOTICE
-b7eb41f911cd75af2526bfe87a27affb7bff875951b0372b76075b1a44b1d559  ./VERSION
+95def72a6f6d7727c6f001b80ecfce1dcf18cf02dfe12b60d528ca7300232979  ./VERSION
 a468bd30a6cba29e6a68aa05c6c57a7f602c6ad08a60ee2bd51ccd51cd63c8ff  ./README.md
 c301ace059bb951996e53e506f5f09dcc138440dfeeec88455d929525640da84  ./tenants-config.json
 41c7bac5e430749b04e14a73a8167a3aba55c9032c5b9d700784e6903c5c5aaa  ./install-multi-tenants.sh
