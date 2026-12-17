@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["../firstFactor.mjs"],
-  "sourcesContent": ["// The first verification a user must pass in MFA management and password\n// reset: 'none' (the user picks a method), 'pk' (passkey first) or 't'\n// (mobile token first). It does not apply to sign-in.\n// The Admin Portal settings Lambda resolves the stored value by the same rule\n// (packages/admin-portal/cdk/lambda/settings/index.mjs).\nexport const FIRST_FACTOR_VALUES = ['none', 'pk', 't'];\n\n/**\n * The tenant's first-factor setting. A tenant saved before this setting\n * existed has only the on/off switch\n * update_profile_force_mobile_token_first_if_registered: on reads as 't',\n * off or missing as 'none'.\n */\nexport const resolveFirstFactor = (config) => {\n\tconst value = config?.update_profile_first_factor;\n\tif (FIRST_FACTOR_VALUES.includes(value)) return value;\n\treturn config?.update_profile_force_mobile_token_first_if_registered ? 't' : 'none';\n};\n"],
-  "mappings": "yaAAA,IAAAA,EAAA,GAAAC,EAAAD,EAAA,yBAAAE,EAAA,uBAAAC,IAAA,eAAAC,EAAAJ,GAKO,IAAME,EAAsB,CAAC,OAAQ,KAAM,GAAG,EAQxCC,EAAsBE,GAAW,CAC7C,IAAMC,EAAQD,GAAQ,4BACtB,OAAIH,EAAoB,SAASI,CAAK,EAAUA,EACzCD,GAAQ,sDAAwD,IAAM,MAC9E",
-  "names": ["firstFactor_exports", "__export", "FIRST_FACTOR_VALUES", "resolveFirstFactor", "__toCommonJS", "config", "value"]
-}

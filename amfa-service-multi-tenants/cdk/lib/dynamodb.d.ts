@@ -11,7 +11,6 @@ export declare class AmfaServcieDDB {
     tenantTable?: Table;
     totpTokenTable?: Table;
     pwdHashTable?: Table;
-    passkeyTable?: Table;
     constructor(scope: Construct, account: string | undefined, region: string | undefined, tenantId: string | undefined, createSharedOnly?: boolean);
     private createAmfaConfigTable;
     private createAmfaTenantTable;
@@ -19,5 +18,4 @@ export declare class AmfaServcieDDB {
     private createSessionIdTable;
     private createTotpTokenTable;
     private createPWDHashTable;
-    private createPasskeyTable;
 }

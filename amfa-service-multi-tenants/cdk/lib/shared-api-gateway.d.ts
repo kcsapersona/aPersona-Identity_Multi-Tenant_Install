@@ -36,8 +36,6 @@ export declare class SharedApiGateway extends Construct {
     private createVpc;
     private createCustomAuthorizer;
     private createSharedLambda;
-    private allowPasskeyUpdate;
-    private denyPasskeyTable;
     /**
      * Create the token exchange Lambda (Python runtime).
      * This lambda handles /oauth2/token endpoint for OIDC token exchange.
