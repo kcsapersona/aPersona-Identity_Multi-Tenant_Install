@@ -37,6 +37,23 @@ store_secret_or_die() {
     fi
 }
 
+# Store the platform SMTP settings in Secrets Manager. provision-tenant reads
+# the password from this secret for a new tenant's SMTP defaults; without it a
+# tenant created in the Admin Portal gets an empty SMTP password.
+# Call after the Admin Portal deploy: the settings are validated, the region
+# is final and the Lambda already has the matching host and user, and a
+# cancelled or failed run leaves the secret as it was. A CodeBuild install is
+# skipped: its CloudFormation stack owns this secret.
+# Known ceiling: a tenant created in the seconds between the deploy and this
+# write gets the previous password (none on a first install). Upgrade path:
+# create a missing secret before the deploy, replace an existing one after it.
+store_platform_smtp_secret() {
+    [[ -n "${CODEBUILD_BUILD_ID:-}" ]] && return 0
+    store_secret_or_die "${SMTP_SECRET_NAME:-apersona/smtp}" \
+        "$(jq -cn --arg host "$SMTP_HOST" --arg user "$SMTP_USER" --arg pass "$SMTP_PASS" '{host: $host, user: $user, pass: $pass}')" \
+        "SMTP credentials for aPersona Identity Manager"
+}
+
 load_config_from_json() {
     # Use TENANTS_CONFIG_FILE if set, otherwise search REPO_ROOT then PROJECT_DIR
     local config_file="${TENANTS_CONFIG_FILE:-}"

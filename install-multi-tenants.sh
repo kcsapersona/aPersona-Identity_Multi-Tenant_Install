@@ -302,6 +302,7 @@ main() {
 
     # Deploy admin portal
     deploy_admin_portal "$@"
+    store_platform_smtp_secret
 
     # Post-deploy: ensure configtype-index GSI exists on amfa-configtable
     # (idempotent; required by ad-sync-dispatcher and the dedicated IP reconciler;
