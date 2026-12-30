@@ -1,0 +1,15 @@
+{
+  "name": "sync-agent-gateway",
+  "version": "1.0.0",
+  "description": "AWS side of the directory sync agent's connection: $connect authorizer, connection and message handler, and the agent API (enroll, rotate)",
+  "type": "module",
+  "scripts": {
+    "build": "rm -rf dist && esbuild authorizer.mjs connection.mjs api.mjs --entry-names=./[name] --bundle --minify --sourcemap --platform=node --target=node20.16 --outdir=dist --external:@aws-sdk/*",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@aws-sdk/client-lambda": "3.1146.0",
+    "esbuild": "^0.25.0"
+  }
+}
