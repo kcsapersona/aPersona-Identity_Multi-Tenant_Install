@@ -1,13 +1,13 @@
 fc36a5a88f2d640ef502c893fc49645015788290b4b465c1ecfdb945b419f1bb  ./NOTICE
 a468bd30a6cba29e6a68aa05c6c57a7f602c6ad08a60ee2bd51ccd51cd63c8ff  ./README.md
 bc1eac1b62bfd521d82bbd816a5ae4845018baf09cb255ad135007ad72ad8baf  ./uninstall.sh
-609ed30dac28130309654b0c0049c2554241d4d9047ace8d9891e9a77df3ca0c  ./VERSION
+74db2bd7b9960a9de804193346480123f45fc972386ed9dcf9606a1f008c16f4  ./VERSION
 e483e5ec23db2926a9a7666a9dc6c400767661569543651514a27ef744b26486  ./update.sh
 1ca091c82f52c202385361553d53a04619681bc729529d12ac8b79cdbd644a69  ./amfa-service-multi-tenants/package.json
 740c8c4e4b13a7740f93fc246fc4159f83eac7771aa2aae30876bf27f454900f  ./amfa-service-multi-tenants/index.html
 865ea015fd01c1391ef2c9d33c21283c557ea64a220064502f579deeb5097ea4  ./amfa-service-multi-tenants/vite.config.js
 e15553d8c3ac5c8f7a9b47b25313faf1daa52f916ef011f478ab49b65ca3a00f  ./amfa-service-multi-tenants/cdk.json
-bca9c2fad3cbe57438c5a7bcf2afdd47a01216a3068b666c68fc32b177d8e3a6  ./amfa-service-multi-tenants/build/index.html
+d44b40aafb7c97f5a81d9e163c0ff68eeae5af2ae324e10439d9182c51e87c81  ./amfa-service-multi-tenants/build/index.html
 21e71b1bf90bff819d901bdddfe8f3eaa00c9fb7d2047fb94c905afc6bd84f8e  ./amfa-service-multi-tenants/build/manifest.json
 90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2  ./amfa-service-multi-tenants/build/robots.txt
 caefb2ca9d80515325f901a72b5f3a88a6cb23b603a7aa2ed25e07133214aeb3  ./amfa-service-multi-tenants/build/assets/manrope-greek-700-normal-DyfsrCpP.woff
@@ -20,6 +20,7 @@ fd1d4d56aa1628213705cb4506ec8b9dfc9f68f3a9ec1fb136fdfaf651f4891e  ./amfa-service
 c93d2a12aaa280f68b9ab7b726ff8dfedda67c99ef9abed047c1847a1cc6d583  ./amfa-service-multi-tenants/build/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2
 d2a12c85a831e4b5db341767d0347fa3d1361d22a1fcb3e361a16b6c90080f71  ./amfa-service-multi-tenants/build/assets/manrope-latin-700-normal-BZp_XxE4.woff2
 143798f65cc631e6af5a77f0d34a2597bbef1ff1b24b73f6e6b12c2a79ebeb14  ./amfa-service-multi-tenants/build/assets/manrope-latin-ext-400-normal-C-X6QNXX.woff
+c0e4b29889f55439fc79ab5e67e4fad650194b8a71198ccf143138f84935e7f3  ./amfa-service-multi-tenants/build/assets/index-DIaFUzlw.js
 72c5354a6f814f3bd38dc3d8caee774f7557b301e69d8428e677b7b73d58d9ee  ./amfa-service-multi-tenants/build/assets/manrope-latin-ext-400-normal-CMDvPJRp.woff2
 19bc9ab84376bb2f88eb858d4293c75dad965c70df7755d0a7f03d10080174b2  ./amfa-service-multi-tenants/build/assets/manrope-vietnamese-700-normal-pt65Fn2Z.woff
 76e600318cebb11dd31d917fe621d2b79cfa4be0830d035fcb125f9db44e69c9  ./amfa-service-multi-tenants/build/assets/newsreader-latin-400-normal-gRTjlS2D.woff
@@ -72,6 +73,7 @@ bdae9d28729e8c68587d5d54e216d771a40d7a6800e824586a6e2f570c2f10df  ./amfa-service
 628a1c849748530c6f7c02c18bdd3191bc19264e20ad2308a8a954605cdb620b  ./amfa-service-multi-tenants/build/assets/manrope-vietnamese-600-normal-lA7a_7Ok.woff
 2ad647b9159d27d27f4999b30598f92e60449fb20d80803bc7b85afafbb446d5  ./amfa-service-multi-tenants/build/assets/manrope-cyrillic-700-normal-Dw_fZAg2.woff2
 8c86fceeb18a3edd641e9102f47450eebde912a3501368671b161e82fbf26e19  ./amfa-service-multi-tenants/build/assets/newsreader-vietnamese-400-normal-DdKr49mV.woff2
+5ea3b8e4a5507968472830d1fad692f76e8898f90976146df077d457ef99dfbb  ./amfa-service-multi-tenants/build/assets/index-legacy-ZRYVYtpA.js
 ff679412842fc3b5ce2dfad626db5261a4e663dcfd1bf1209bdfc61c2b2f37e6  ./amfa-service-multi-tenants/build/assets/manrope-latin-ext-600-normal-_gBojHdJ.woff2
 30c1ddd70569e361b96928029c4e7b769467f3cbf31422ab6020c14ce10f743f  ./amfa-service-multi-tenants/build/assets/newsreader-vietnamese-500-normal-BEAbKU8A.woff
 283da63611967513d643fdfb2d8e4ffa33cce5b8baef5ae06eb117d9327e771e  ./amfa-service-multi-tenants/build/assets/manrope-latin-ext-800-normal-BQAQsuQc.woff
@@ -143,14 +145,12 @@ cc190ed1b64eb650a4ad7e97c7a668cb8b34acd9c4c7f7bf4372c0cbacd35795  ./amfa-service
 5917871d3cc970d8ce195101cbf65c1f68ec948022eb6070030342bb7edfb3bb  ./amfa-service-multi-tenants/build/assets/inter-cyrillic-700-normal-CjBOestx.woff2
 e66067814f1c672d33a457e4f4d102c818b481420e2234cf685ebdbf2f443904  ./amfa-service-multi-tenants/build/assets/newsreader-latin-400-normal-BFBkh4jY.woff2
 e5d35fda4759b0d63ebcc6cca0627d98d9208254ce851c85df29e4d12aeafb61  ./amfa-service-multi-tenants/build/assets/manrope-latin-700-normal-DGRFkw-m.woff
-4f1543b0e5896d77f56979ecb143354bb3bb37e0578db5d09efc18e7cc670d1f  ./amfa-service-multi-tenants/build/assets/index-Cr1SqlAf.js
 e20fa0b4fd2dd26e4d14b3ac3cc922509c3a63fa5e910e90c614544aa042dd45  ./amfa-service-multi-tenants/build/assets/inter-latin-400-normal-CyCys3Eg.woff
 c85d11bde719108cc9a4f6f5b008087f6c36493b47395580d4f5336182b0f0c7  ./amfa-service-multi-tenants/build/assets/inter-greek-ext-500-normal-2j5mBUwD.woff
 e250c05aebcf49971e0b25f476992dd463c28c0292ebb204d9db542fb5066ca7  ./amfa-service-multi-tenants/build/assets/inter-cyrillic-ext-500-normal-BmqWE9Dz.woff
 9351807747be49c454126c69b1904674de240085d170524caa5983b06451a76a  ./amfa-service-multi-tenants/build/assets/newsreader-latin-600-normal-DUnT2r2g.woff
 6e441a6c94788318fa02b6d0a633aa29eebe27b69c6567eb1e59b4edc68ed70e  ./amfa-service-multi-tenants/build/assets/inter-cyrillic-400-normal-HOLc17fK.woff
 377eaffaf00d2fe381870f08f098e3ad266618253c9d4197647b89816784e49c  ./amfa-service-multi-tenants/build/assets/manrope-cyrillic-400-normal-Dvx59UGC.woff
-ebf13a028688ae1960debc779d74348af0a05f3a44f754247ea66bc4541af15d  ./amfa-service-multi-tenants/build/assets/index-legacy-DZbdPvPc.js
 8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc  ./amfa-service-multi-tenants/build/assets/inter-latin-400-normal-C38fXH4l.woff2
 215b0cac2778da21525aab1d204b59b4261099b64afd010864f73ec9613ec5ba  ./amfa-service-multi-tenants/build/assets/space-grotesk-latin-ext-700-normal-HVCqSBdx.woff
 ef572f9187a8be018d9d9c2c6b77c1f6cb2af4199f02fc16c292ea10ab25a2cc  ./amfa-service-multi-tenants/build/assets/inter-cyrillic-ext-400-normal-BQZuk6qB.woff2
@@ -246,8 +246,8 @@ d9e69eef220c0268574f27e6f6c7bbb432da3928b479e753f09b177e33d21456  ./amfa-service
 93bf357c3185a1eecca5907ed41ac46f45467a7dc47f82b400ec8df3e3a7b74c  ./amfa-service-multi-tenants/cdk/lambda/defineauthchallenge/defineauthchallenge.js
 3897fe5db83ed937143f60c7d5f0e663a8e9784b68ddba4f44c3aaee097e4553  ./amfa-service-multi-tenants/cdk/lambda/token/mytoken.py
 0118a0dc2cdaa2eb7b8c5f09b24f7990fb4957890cbe612561ee5b5b56b8281c  ./amfa-service-multi-tenants/cdk/lambda/amfa/package.json
-1dfccc8a678cd273b2cd52149cb5accdc4a15b0029b742ed4a412f8821491eed  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js
-85f7c0e25358a53b4ec07899f154d41a9fd70b67f69afd0e506e1358856b0b37  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js.map
+c3cab86b84bfba0cac41ccd6a6570f36143ad8f9354263172c48c41946e4c9db  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js
+f8070feca56c8f05e389d0ea029acfd31ed02842fe1b1cbf60b067169bf3e71e  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/amfa.js.map
 9e4aebe4653c5ab1b6666f7e32aec7d70d953859317c5207f5b9ca0afc241425  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/const.js
 c716d12766ea1f4f276b127e6b07b5674b054b168cddb81f20eefd27131ef4c3  ./amfa-service-multi-tenants/cdk/lambda/amfa/dist/const.js.map
 3f54d2699c2397e388a5ea1d4fb61724c9d4499057c4695ce05156a04c6254cb  ./amfa-service-multi-tenants/cdk/lambda/passwordreset/package.json
